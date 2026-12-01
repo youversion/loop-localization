@@ -3657,3 +3657,12 @@ msgstr "Listen to God’s voice today."
 
 msgid "godHelpsUsInTrouble"
 msgstr "God helps us in trouble."
+
+msgid "helpUsDesignANewIllustratedFeature"
+msgstr "Help us design a new illustrated feature"
+
+msgid "wereTestingIllustrationsForANewFeature"
+msgstr "We’re testing illustrations for a new feature, and we’d love to get your input."
+
+msgid "takeAShortSurveyTitleCase"
+msgstr "Take a Short Survey"
