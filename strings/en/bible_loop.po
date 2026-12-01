@@ -20,7 +20,7 @@ msgid "couldntLoadBibleVersions"
 msgstr "Couldn’t load Bible versions."
 
 msgid "getRemindedToSpendTimeInGodsWord"
-msgstr "Get reminded to spend time in God's Word every day."
+msgstr "Stay in the loop! Get reminded to spend time in God’s Word every day."
 
 msgid "letsFigureOutTheBestPlaceToStart"
 msgstr "Let's figure out the best place for you to start."
@@ -3657,3 +3657,15 @@ msgstr "Listen to God’s voice today."
 
 msgid "godHelpsUsInTrouble"
 msgstr "God helps us in trouble."
+
+msgid "browseAllLoops"
+msgstr "Browse all Loops"
+
+msgid "youCanFindOtherBibleVersionsHere"
+msgstr "You can find other Bible Versions here."
+
+msgid "turnOnNotifications"
+msgstr "Turn On Notifications"
+
+msgid "turnOn"
+msgstr "Turn On"
