@@ -3672,3 +3672,12 @@ msgstr "Stay in the loop! Get reminded to spend time in God’s Word every day."
 
 msgid "turnOn"
 msgstr "Turn On"
+
+msgid "helpUsDesignANewIllustratedFeature"
+msgstr "Help us design a new illustrated feature"
+
+msgid "wereTestingIllustrationsForANewFeature"
+msgstr "We’re testing illustrations for a new feature, and we’d love to get your input."
+
+msgid "takeAShortSurveyTitleCase"
+msgstr "Take a Short Survey"
