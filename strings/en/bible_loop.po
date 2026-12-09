@@ -3671,7 +3671,7 @@ msgid "turnOnNotifications"
 msgstr "Enable Notifications"
 
 msgid "stayInTheLoop"
-msgstr "Stay in the loop! Get reminded to spend time in God’s Word every day."
+msgstr "Enable a daily reminder to spend time in God's Word."
 
 msgid "turnOn"
 msgstr "Enable Now"
