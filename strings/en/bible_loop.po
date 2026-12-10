@@ -23,16 +23,16 @@ msgid "couldntLoadBibleVersions"
 msgstr "Couldn’t load Bible versions."
 
 msgid "getRemindedToSpendTimeInGodsWord"
-msgstr "Get reminded to spend time in God's Word every day."
+msgstr "Enable a daily reminder to spend time in God's Word"
 
 msgid "letsFigureOutTheBestPlaceToStart"
-msgstr "Let's figure out the best place for you to start."
+msgstr "Let’s start here"
 
 msgid "howWouldYouDescribeYourFaith"
 msgstr "How would you describe your faith?"
 
 msgid "whatAreYourGoalsForTheBible"
-msgstr "What are your goals when it comes to the Bible? Select all that apply."
+msgstr "What are your goals for studying the Bible? Select all that apply."
 
 msgid "chooseYourFirstLoop"
 msgstr "Choose your first Loop"
@@ -758,7 +758,7 @@ msgid "letUsKnow"
 msgstr "Let Us Know"
 
 msgid "letsMakeSureWereSpeakingTheSameLanguage"
-msgstr "Let’s make sure we’re speaking the same language."
+msgstr "Let’s make sure we’re speaking the same language"
 
 msgid "levelComplete"
 msgstr "%1$s Complete!"
@@ -3665,16 +3665,16 @@ msgid "browseAllLoops"
 msgstr "Browse all Loops"
 
 msgid "youCanFindOtherBibleVersionsHere"
-msgstr "You can find other Bible Versions here."
+msgstr "Find Bible Versions here."
 
 msgid "turnOnNotifications"
-msgstr "Turn On Notifications"
+msgstr "Enable Notifications"
 
 msgid "stayInTheLoop"
-msgstr "Stay in the loop! Get reminded to spend time in God’s Word every day."
+msgstr "Enable a daily reminder to spend time in God's Word."
 
 msgid "turnOn"
-msgstr "Turn On"
+msgstr "Enable Now"
 
 msgid "helpUsDesignANewIllustratedFeature"
 msgstr "Help us design a new illustrated feature"
