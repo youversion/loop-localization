@@ -295,6 +295,9 @@ msgstr "Change Profile Picture"
 msgid "changeCover"
 msgstr "Change Cover"
 
+msgid "changeDisplayName"
+msgstr "Change Display Name"
+
 msgid "completed"
 msgstr "Completed"
 
@@ -968,7 +971,7 @@ msgid "testYourMemory"
 msgstr "Test Your Memory"
 
 msgid "thisIsHowYoullAppearToOthers"
-msgstr "This is how you’ll appear to others. You won’t be able to change this later."
+msgstr "This is how you’ll appear to others."
 
 msgid "thisIsTheDayThatTheLordHasMade"
 msgstr "#This is the day\n#that the Lord has made."
