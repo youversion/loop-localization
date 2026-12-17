@@ -949,9 +949,6 @@ msgstr "Stay on track"
 msgid "storyShareImage"
 msgstr "Use as wallpaper or share with your friends."
 
-msgid "streetlightsAudioBibleNowAvailableForNlt"
-msgstr "Streetlights Audio Bible is now available for the NLT. Listen to word-for-word scripture read dynamically over a custom-made soundtrack."
-
 msgid "takeAShortSurvey"
 msgstr "Take a short survey"
 
