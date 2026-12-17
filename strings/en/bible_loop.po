@@ -458,7 +458,7 @@ msgid "backToSignIn"
 msgstr "Back to Sign In"
 
 msgid "beStillAndKnowThatGodIsWithYou"
-msgstr "Be still and\nknow that #God\nis with you.#"
+msgstr "Be still and know that God is with you."
 
 msgid "bibleLoop"
 msgstr "Bible Loop"
@@ -644,7 +644,7 @@ msgid "getStarted"
 msgstr "Get started"
 
 msgid "godIsMyRefugeAndMyStrength"
-msgstr "God is my\n#Refuge# and my\n#strength.#"
+msgstr "God is my refuge and my strength."
 
 msgid "godThankYouForAlwaysBeingWithMe"
 msgstr "God, thank You for always being with me. Please guide my heart and mind today. Help me to follow Your word and become more like You each and everyday. In Jesus’ Name, Amen."
@@ -661,9 +661,6 @@ msgstr "Good morning!"
 msgid "googleSignInIsNotAvailableOnThisDevice"
 msgstr "Google sign-in is not available on this device."
 
-msgid "greetingsBeALightInTheDarkness"
-msgstr "#Be a light in# the darkness!"
-
 msgid "greetingsChooseToSmile"
 msgstr "Choose to smile."
 
@@ -672,9 +669,6 @@ msgstr "Dream big, trust God's plan."
 
 msgid "greetingsGodsGotYourBackAlways"
 msgstr "God's got your back, always."
-
-msgid "greetingsGodsLoveFuelsYourCourage"
-msgstr "God's #love\nfuels # your\ncourage."
 
 msgid "greetingsGodsPlanIncludesYou"
 msgstr "God's plan includes you!"
@@ -704,7 +698,7 @@ msgid "howOldAreYou"
 msgstr "How old are you?"
 
 msgid "iAmTheWayTheTruthAndTheLife"
-msgstr "I AM the #way\n#the #truth# and\nthe #life.#"
+msgstr "I am the way, the truth, and the life."
 
 msgid "ifYouDeleteYourAccount"
 msgstr "If you delete your account, you’ll lose access to your Bible progress across all our Bible apps."
@@ -726,9 +720,6 @@ msgstr "Invalid email or username"
 
 msgid "invalidPassword"
 msgstr "Invalid password"
-
-msgid "inWeaknessHeIsString"
-msgstr "#In Weakness#\nhe is strong. "
 
 msgid "joinTheLeaderboard"
 msgstr "Join the Leaderboard"
@@ -755,7 +746,7 @@ msgid "leaderboard"
 msgstr "Leaderboard"
 
 msgid "letGodLiveThroughYou"
-msgstr "Let God live\n#through you.#"
+msgstr "Let God live through you."
 
 msgid "letUsKnow"
 msgstr "Let Us Know"
@@ -905,7 +896,7 @@ msgid "prayerOfTheDay"
 msgstr "Prayer of the Day"
 
 msgid "prayMoreWorryLess"
-msgstr "Pray More.#\nWorry Less.#"
+msgstr "Pray more. Worry less."
 
 msgid "profileUpper"
 msgstr "PROFILE"
@@ -947,7 +938,7 @@ msgid "shareWithFriends"
 msgstr "Share with Friends!"
 
 msgid "slowDownAndListenToGodsVoice"
-msgstr "Slow down\nand listen to\n#God's voice.#"
+msgstr "Slow down and listen to God's voice."
 
 msgid "startAStreak"
 msgstr "Start a Streak"
@@ -974,7 +965,7 @@ msgid "thisIsHowYoullAppearToOthers"
 msgstr "This is how you’ll appear to others."
 
 msgid "thisIsTheDayThatTheLordHasMade"
-msgstr "#This is the day\n#that the Lord has made."
+msgstr "This is the day that the Lord has made."
 
 msgid "toListenToTheBibleConnectToTheInternet"
 msgstr "To listen to the Bible, connect to the internet and try again."
