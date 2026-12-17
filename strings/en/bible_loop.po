@@ -1782,18 +1782,8 @@ msgstr "Forward"
 msgid "forwardSkip"
 msgstr "Forward"
 
-msgid "freezeRemaining"
-msgid_plural "freezeRemaining"
-msgstr[0] "%1$s freeze remaining"
-msgstr[1] "%1$s freezes remaining"
-
 msgid "freezes"
 msgstr "Freezes"
-
-msgid "freezesRemaining"
-msgid_plural "freezesRemaining"
-msgstr[0] "%1$s freeze remaining"
-msgstr[1] "%1$s freezes remaining"
 
 msgid "friendHasNoImagesYet"
 msgstr "Your friend doesn't have any images yet."
