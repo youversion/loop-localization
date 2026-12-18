@@ -271,6 +271,210 @@ msgstr "Companion"
 msgid "profilePictureNeighbor"
 msgstr "Neighbor"
 
+msgid "profilePictureCat"
+msgstr "Cat"
+
+msgid "profilePictureGoose"
+msgstr "Goose"
+
+msgid "profilePictureDog"
+msgstr "Dog"
+
+msgid "profilePictureLadybug"
+msgstr "Ladybug"
+
+msgid "profilePictureCapybara"
+msgstr "Capybara"
+
+msgid "profilePicturePlatypus"
+msgstr "Platypus"
+
+msgid "profilePictureDuck"
+msgstr "Duck"
+
+msgid "profilePictureOtter"
+msgstr "Otter"
+
+msgid "profilePictureSeal"
+msgstr "Seal"
+
+msgid "displayNameFormat"
+msgstr "%1$s %2$s"
+
+msgid "displayNameAdjectiveCurious"
+msgstr "Curious"
+
+msgid "displayNameAdjectiveClever"
+msgstr "Clever"
+
+msgid "displayNameAdjectiveChill"
+msgstr "Chill"
+
+msgid "displayNameAdjectiveBold"
+msgstr "Bold"
+
+msgid "displayNameAdjectiveFriendly"
+msgstr "Friendly"
+
+msgid "displayNameAdjectiveBright"
+msgstr "Bright"
+
+msgid "displayNameAdjectiveMysterious"
+msgstr "Mysterious"
+
+msgid "displayNameAdjectiveFearless"
+msgstr "Fearless"
+
+msgid "displayNameAdjectiveBrave"
+msgstr "Brave"
+
+msgid "displayNameAdjectiveMighty"
+msgstr "Mighty"
+
+msgid "displayNameAdjectiveLegendary"
+msgstr "Legendary"
+
+msgid "displayNameAdjectiveLoyal"
+msgstr "Loyal"
+
+msgid "displayNameAdjectiveKind"
+msgstr "Kind"
+
+msgid "displayNameAdjectiveGentle"
+msgstr "Gentle"
+
+msgid "displayNameAdjectiveHonest"
+msgstr "Honest"
+
+msgid "displayNameAdjectiveThoughtful"
+msgstr "Thoughtful"
+
+msgid "displayNameAdjectiveSteady"
+msgstr "Steady"
+
+msgid "displayNameAdjectivePatient"
+msgstr "Patient"
+
+msgid "displayNameAdjectiveCalm"
+msgstr "Calm"
+
+msgid "displayNameAdjectiveWise"
+msgstr "Wise"
+
+msgid "displayNameAdjectiveHopeful"
+msgstr "Hopeful"
+
+msgid "displayNameAdjectiveFaithful"
+msgstr "Faithful"
+
+msgid "displayNameAdjectiveTrusty"
+msgstr "Trusty"
+
+msgid "displayNameAdjectiveSincere"
+msgstr "Sincere"
+
+msgid "displayNameAdjectiveLively"
+msgstr "Lively"
+
+msgid "displayNameAdjectiveSunny"
+msgstr "Sunny"
+
+msgid "displayNameAdjectiveJoyful"
+msgstr "Joyful"
+
+msgid "displayNameAdjectiveCheerful"
+msgstr "Cheerful"
+
+msgid "displayNameAdjectiveWhimsical"
+msgstr "Whimsical"
+
+msgid "displayNameAdjectiveAdventurous"
+msgstr "Adventurous"
+
+msgid "displayNameAdjectiveRoaming"
+msgstr "Roaming"
+
+msgid "displayNameAdjectiveTraveling"
+msgstr "Traveling"
+
+msgid "displayNameAdjectiveSeeking"
+msgstr "Seeking"
+
+msgid "displayNameAdjectiveExploring"
+msgstr "Exploring"
+
+msgid "displayNameAdjectiveDreaming"
+msgstr "Dreaming"
+
+msgid "displayNameAdjectiveImaginative"
+msgstr "Imaginative"
+
+msgid "displayNameAdjectiveInspired"
+msgstr "Inspired"
+
+msgid "displayNameAdjectiveCreative"
+msgstr "Creative"
+
+msgid "displayNameAdjectiveCourageous"
+msgstr "Courageous"
+
+msgid "displayNameAdjectiveDaring"
+msgstr "Daring"
+
+msgid "displayNameAdjectiveNoble"
+msgstr "Noble"
+
+msgid "displayNameAdjectiveRadiant"
+msgstr "Radiant"
+
+msgid "displayNameAdjectiveGlorious"
+msgstr "Glorious"
+
+msgid "displayNameAdjectiveAwesome"
+msgstr "Awesome"
+
+msgid "displayNameAdjectiveEpic"
+msgstr "Epic"
+
+msgid "displayNameAdjectiveFun"
+msgstr "Fun"
+
+msgid "displayNameAdjectiveGenuine"
+msgstr "Genuine"
+
+msgid "displayNameAdjectiveUnique"
+msgstr "Unique"
+
+msgid "displayNameAdjectivePlayful"
+msgstr "Playful"
+
+msgid "displayNameAdjectivePeaceful"
+msgstr "Peaceful"
+
+msgid "displayNameAdjectiveLucky"
+msgstr "Lucky"
+
+msgid "displayNameAdjectiveQuick"
+msgstr "Quick"
+
+msgid "displayNameAdjectiveSharp"
+msgstr "Sharp"
+
+msgid "displayNameAdjectiveDramatic"
+msgstr "Dramatic"
+
+msgid "displayNameAdjectiveWandering"
+msgstr "Wandering"
+
+msgid "displayNameAdjectiveRestless"
+msgstr "Restless"
+
+msgid "displayNameAdjectiveCareful"
+msgstr "Careful"
+
+msgid "displayNameAdjectivePlucky"
+msgstr "Plucky"
+
 msgid "coverColorGreen"
 msgstr "Green"
 
