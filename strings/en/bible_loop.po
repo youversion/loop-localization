@@ -271,6 +271,210 @@ msgstr "Companion"
 msgid "profilePictureNeighbor"
 msgstr "Neighbor"
 
+msgid "profilePictureCat"
+msgstr "Cat"
+
+msgid "profilePictureGoose"
+msgstr "Goose"
+
+msgid "profilePictureDog"
+msgstr "Dog"
+
+msgid "profilePictureLadybug"
+msgstr "Ladybug"
+
+msgid "profilePictureCapybara"
+msgstr "Capybara"
+
+msgid "profilePicturePlatypus"
+msgstr "Platypus"
+
+msgid "profilePictureDuck"
+msgstr "Duck"
+
+msgid "profilePictureOtter"
+msgstr "Otter"
+
+msgid "profilePictureSeal"
+msgstr "Seal"
+
+msgid "displayNameFormat"
+msgstr "%1$s %2$s"
+
+msgid "displayNameAdjectiveCurious"
+msgstr "Curious"
+
+msgid "displayNameAdjectiveClever"
+msgstr "Clever"
+
+msgid "displayNameAdjectiveChill"
+msgstr "Chill"
+
+msgid "displayNameAdjectiveBold"
+msgstr "Bold"
+
+msgid "displayNameAdjectiveFriendly"
+msgstr "Friendly"
+
+msgid "displayNameAdjectiveBright"
+msgstr "Bright"
+
+msgid "displayNameAdjectiveMysterious"
+msgstr "Mysterious"
+
+msgid "displayNameAdjectiveFearless"
+msgstr "Fearless"
+
+msgid "displayNameAdjectiveBrave"
+msgstr "Brave"
+
+msgid "displayNameAdjectiveMighty"
+msgstr "Mighty"
+
+msgid "displayNameAdjectiveLegendary"
+msgstr "Legendary"
+
+msgid "displayNameAdjectiveLoyal"
+msgstr "Loyal"
+
+msgid "displayNameAdjectiveKind"
+msgstr "Kind"
+
+msgid "displayNameAdjectiveGentle"
+msgstr "Gentle"
+
+msgid "displayNameAdjectiveHonest"
+msgstr "Honest"
+
+msgid "displayNameAdjectiveThoughtful"
+msgstr "Thoughtful"
+
+msgid "displayNameAdjectiveSteady"
+msgstr "Steady"
+
+msgid "displayNameAdjectivePatient"
+msgstr "Patient"
+
+msgid "displayNameAdjectiveCalm"
+msgstr "Calm"
+
+msgid "displayNameAdjectiveWise"
+msgstr "Wise"
+
+msgid "displayNameAdjectiveHopeful"
+msgstr "Hopeful"
+
+msgid "displayNameAdjectiveFaithful"
+msgstr "Faithful"
+
+msgid "displayNameAdjectiveTrusty"
+msgstr "Trusty"
+
+msgid "displayNameAdjectiveSincere"
+msgstr "Sincere"
+
+msgid "displayNameAdjectiveLively"
+msgstr "Lively"
+
+msgid "displayNameAdjectiveSunny"
+msgstr "Sunny"
+
+msgid "displayNameAdjectiveJoyful"
+msgstr "Joyful"
+
+msgid "displayNameAdjectiveCheerful"
+msgstr "Cheerful"
+
+msgid "displayNameAdjectiveWhimsical"
+msgstr "Whimsical"
+
+msgid "displayNameAdjectiveAdventurous"
+msgstr "Adventurous"
+
+msgid "displayNameAdjectiveRoaming"
+msgstr "Roaming"
+
+msgid "displayNameAdjectiveTraveling"
+msgstr "Traveling"
+
+msgid "displayNameAdjectiveSeeking"
+msgstr "Seeking"
+
+msgid "displayNameAdjectiveExploring"
+msgstr "Exploring"
+
+msgid "displayNameAdjectiveDreaming"
+msgstr "Dreaming"
+
+msgid "displayNameAdjectiveImaginative"
+msgstr "Imaginative"
+
+msgid "displayNameAdjectiveInspired"
+msgstr "Inspired"
+
+msgid "displayNameAdjectiveCreative"
+msgstr "Creative"
+
+msgid "displayNameAdjectiveCourageous"
+msgstr "Courageous"
+
+msgid "displayNameAdjectiveDaring"
+msgstr "Daring"
+
+msgid "displayNameAdjectiveNoble"
+msgstr "Noble"
+
+msgid "displayNameAdjectiveRadiant"
+msgstr "Radiant"
+
+msgid "displayNameAdjectiveGlorious"
+msgstr "Glorious"
+
+msgid "displayNameAdjectiveAwesome"
+msgstr "Awesome"
+
+msgid "displayNameAdjectiveEpic"
+msgstr "Epic"
+
+msgid "displayNameAdjectiveFun"
+msgstr "Fun"
+
+msgid "displayNameAdjectiveGenuine"
+msgstr "Genuine"
+
+msgid "displayNameAdjectiveUnique"
+msgstr "Unique"
+
+msgid "displayNameAdjectivePlayful"
+msgstr "Playful"
+
+msgid "displayNameAdjectivePeaceful"
+msgstr "Peaceful"
+
+msgid "displayNameAdjectiveLucky"
+msgstr "Lucky"
+
+msgid "displayNameAdjectiveQuick"
+msgstr "Quick"
+
+msgid "displayNameAdjectiveSharp"
+msgstr "Sharp"
+
+msgid "displayNameAdjectiveDramatic"
+msgstr "Dramatic"
+
+msgid "displayNameAdjectiveWandering"
+msgstr "Wandering"
+
+msgid "displayNameAdjectiveRestless"
+msgstr "Restless"
+
+msgid "displayNameAdjectiveCareful"
+msgstr "Careful"
+
+msgid "displayNameAdjectivePlucky"
+msgstr "Plucky"
+
 msgid "coverColorGreen"
 msgstr "Green"
 
@@ -457,9 +661,6 @@ msgstr "Back to Home"
 msgid "backToSignIn"
 msgstr "Back to Sign In"
 
-msgid "beStillAndKnowThatGodIsWithYou"
-msgstr "Be still and\nknow that #God\nis with you.#"
-
 msgid "bibleLoop"
 msgstr "Bible Loop"
 
@@ -643,9 +844,6 @@ msgstr "From"
 msgid "getStarted"
 msgstr "Get started"
 
-msgid "godIsMyRefugeAndMyStrength"
-msgstr "God is my\n#Refuge# and my\n#strength.#"
-
 msgid "godThankYouForAlwaysBeingWithMe"
 msgstr "God, thank You for always being with me. Please guide my heart and mind today. Help me to follow Your word and become more like You each and everyday. In Jesus’ Name, Amen."
 
@@ -661,9 +859,6 @@ msgstr "Good morning!"
 msgid "googleSignInIsNotAvailableOnThisDevice"
 msgstr "Google sign-in is not available on this device."
 
-msgid "greetingsBeALightInTheDarkness"
-msgstr "#Be a light in# the darkness!"
-
 msgid "greetingsChooseToSmile"
 msgstr "Choose to smile."
 
@@ -672,9 +867,6 @@ msgstr "Dream big, trust God's plan."
 
 msgid "greetingsGodsGotYourBackAlways"
 msgstr "God's got your back, always."
-
-msgid "greetingsGodsLoveFuelsYourCourage"
-msgstr "God's #love\nfuels # your\ncourage."
 
 msgid "greetingsGodsPlanIncludesYou"
 msgstr "God's plan includes you!"
@@ -703,9 +895,6 @@ msgstr "Highlights"
 msgid "howOldAreYou"
 msgstr "How old are you?"
 
-msgid "iAmTheWayTheTruthAndTheLife"
-msgstr "I AM the #way\n#the #truth# and\nthe #life.#"
-
 msgid "ifYouDeleteYourAccount"
 msgstr "If you delete your account, you’ll lose access to your Bible progress across all our Bible apps."
 
@@ -726,9 +915,6 @@ msgstr "Invalid email or username"
 
 msgid "invalidPassword"
 msgstr "Invalid password"
-
-msgid "inWeaknessHeIsString"
-msgstr "#In Weakness#\nhe is strong. "
 
 msgid "joinTheLeaderboard"
 msgstr "Join the Leaderboard"
@@ -754,9 +940,6 @@ msgstr "Last Week’s Results"
 msgid "leaderboard"
 msgstr "Leaderboard"
 
-msgid "letGodLiveThroughYou"
-msgstr "Let God live\n#through you.#"
-
 msgid "letUsKnow"
 msgstr "Let Us Know"
 
@@ -765,9 +948,6 @@ msgstr "Let’s make sure we’re speaking the same language"
 
 msgid "levelComplete"
 msgstr "%1$s Complete!"
-
-msgid "listenToTheBibleWithHipHop"
-msgstr "Listen to the Bible with hip hop"
 
 msgid "lookAtYouGo"
 msgstr "Look at you go!"
@@ -904,9 +1084,6 @@ msgstr "Please enter your email or username"
 msgid "prayerOfTheDay"
 msgstr "Prayer of the Day"
 
-msgid "prayMoreWorryLess"
-msgstr "Pray More.#\nWorry Less.#"
-
 msgid "profileUpper"
 msgstr "PROFILE"
 
@@ -946,9 +1123,6 @@ msgstr "Check out this Bible Loop!"
 msgid "shareWithFriends"
 msgstr "Share with Friends!"
 
-msgid "slowDownAndListenToGodsVoice"
-msgstr "Slow down\nand listen to\n#God's voice.#"
-
 msgid "startAStreak"
 msgstr "Start a Streak"
 
@@ -957,9 +1131,6 @@ msgstr "Stay on track"
 
 msgid "storyShareImage"
 msgstr "Use as wallpaper or share with your friends."
-
-msgid "streetlightsAudioBibleNowAvailableForNlt"
-msgstr "Streetlights Audio Bible is now available for the NLT. Listen to word-for-word scripture read dynamically over a custom-made soundtrack."
 
 msgid "takeAShortSurvey"
 msgstr "Take a short survey"
@@ -973,14 +1144,8 @@ msgstr "Test Your Memory"
 msgid "thisIsHowYoullAppearToOthers"
 msgstr "This is how you’ll appear to others."
 
-msgid "thisIsTheDayThatTheLordHasMade"
-msgstr "#This is the day\n#that the Lord has made."
-
 msgid "toListenToTheBibleConnectToTheInternet"
 msgstr "To listen to the Bible, connect to the internet and try again."
-
-msgid "tryItOut"
-msgstr "Try it Out"
 
 msgid "tryMemorizingTheVerseOfTheDay"
 msgstr "Try memorizing the Verse of the Day, or select another verse from any part of the Bible."
@@ -1426,9 +1591,6 @@ msgstr "Back to first"
 msgid "badges"
 msgstr "Badges"
 
-msgid "beALightInTheDarkness"
-msgstr "Be a light in the darkness."
-
 msgid "becauseOfYou"
 msgstr "It's Because of You"
 
@@ -1791,18 +1953,8 @@ msgstr "Forward"
 msgid "forwardSkip"
 msgstr "Forward"
 
-msgid "freezeRemaining"
-msgid_plural "freezeRemaining"
-msgstr[0] "%1$s freeze remaining"
-msgstr[1] "%1$s freezes remaining"
-
 msgid "freezes"
 msgstr "Freezes"
-
-msgid "freezesRemaining"
-msgid_plural "freezesRemaining"
-msgstr[0] "%1$s freeze remaining"
-msgstr[1] "%1$s freezes remaining"
 
 msgid "friendHasNoImagesYet"
 msgstr "Your friend doesn't have any images yet."
@@ -1830,9 +1982,6 @@ msgstr "GIVE YOURSELF A HIGH-FIVE!"
 
 msgid "go"
 msgstr "Go"
-
-msgid "godsLoveFuelsYourCourage"
-msgstr "God's love fuels your courage."
 
 msgid "goldStarForYou"
 msgstr "GOLD STAR FOR YOU!"
@@ -1968,9 +2117,6 @@ msgstr "The email address is invalid."
 
 msgid "invite"
 msgstr "Hey! I love using YouVersion, and I think you will, too. You can study God's Word, read and watch daily devotionals, pray with friends, and more! Get it here:"
-
-msgid "inWeaknessHeIsStrong"
-msgstr "In weakness, He is strong."
 
 msgid "itsBibleTime"
 msgstr "🕜 It’s Bible time!"
