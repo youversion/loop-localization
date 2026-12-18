@@ -457,9 +457,6 @@ msgstr "Back to Home"
 msgid "backToSignIn"
 msgstr "Back to Sign In"
 
-msgid "beStillAndKnowThatGodIsWithYou"
-msgstr "Be still and know that God is with you."
-
 msgid "bibleLoop"
 msgstr "Bible Loop"
 
@@ -643,9 +640,6 @@ msgstr "From"
 msgid "getStarted"
 msgstr "Get started"
 
-msgid "godIsMyRefugeAndMyStrength"
-msgstr "God is my refuge and my strength."
-
 msgid "godThankYouForAlwaysBeingWithMe"
 msgstr "God, thank You for always being with me. Please guide my heart and mind today. Help me to follow Your word and become more like You each and everyday. In Jesus’ Name, Amen."
 
@@ -697,9 +691,6 @@ msgstr "Highlights"
 msgid "howOldAreYou"
 msgstr "How old are you?"
 
-msgid "iAmTheWayTheTruthAndTheLife"
-msgstr "I am the way, the truth, and the life."
-
 msgid "ifYouDeleteYourAccount"
 msgstr "If you delete your account, you’ll lose access to your Bible progress across all our Bible apps."
 
@@ -745,9 +736,6 @@ msgstr "Last Week’s Results"
 msgid "leaderboard"
 msgstr "Leaderboard"
 
-msgid "letGodLiveThroughYou"
-msgstr "Let God live through you."
-
 msgid "letUsKnow"
 msgstr "Let Us Know"
 
@@ -756,9 +744,6 @@ msgstr "Let’s make sure we’re speaking the same language"
 
 msgid "levelComplete"
 msgstr "%1$s Complete!"
-
-msgid "listenToTheBibleWithHipHop"
-msgstr "Listen to the Bible with hip hop"
 
 msgid "lookAtYouGo"
 msgstr "Look at you go!"
@@ -895,9 +880,6 @@ msgstr "Please enter your email or username"
 msgid "prayerOfTheDay"
 msgstr "Prayer of the Day"
 
-msgid "prayMoreWorryLess"
-msgstr "Pray more. Worry less."
-
 msgid "profileUpper"
 msgstr "PROFILE"
 
@@ -937,9 +919,6 @@ msgstr "Check out this Bible Loop!"
 msgid "shareWithFriends"
 msgstr "Share with Friends!"
 
-msgid "slowDownAndListenToGodsVoice"
-msgstr "Slow down and listen to God's voice."
-
 msgid "startAStreak"
 msgstr "Start a Streak"
 
@@ -961,14 +940,8 @@ msgstr "Test Your Memory"
 msgid "thisIsHowYoullAppearToOthers"
 msgstr "This is how you’ll appear to others."
 
-msgid "thisIsTheDayThatTheLordHasMade"
-msgstr "This is the day that the Lord has made."
-
 msgid "toListenToTheBibleConnectToTheInternet"
 msgstr "To listen to the Bible, connect to the internet and try again."
-
-msgid "tryItOut"
-msgstr "Try it Out"
 
 msgid "tryMemorizingTheVerseOfTheDay"
 msgstr "Try memorizing the Verse of the Day, or select another verse from any part of the Bible."
@@ -1414,9 +1387,6 @@ msgstr "Back to first"
 msgid "badges"
 msgstr "Badges"
 
-msgid "beALightInTheDarkness"
-msgstr "Be a light in the darkness."
-
 msgid "becauseOfYou"
 msgstr "It's Because of You"
 
@@ -1809,9 +1779,6 @@ msgstr "GIVE YOURSELF A HIGH-FIVE!"
 msgid "go"
 msgstr "Go"
 
-msgid "godsLoveFuelsYourCourage"
-msgstr "God's love fuels your courage."
-
 msgid "goldStarForYou"
 msgstr "GOLD STAR FOR YOU!"
 
@@ -1946,9 +1913,6 @@ msgstr "The email address is invalid."
 
 msgid "invite"
 msgstr "Hey! I love using YouVersion, and I think you will, too. You can study God's Word, read and watch daily devotionals, pray with friends, and more! Get it here:"
-
-msgid "inWeaknessHeIsStrong"
-msgstr "In weakness, He is strong."
 
 msgid "itsBibleTime"
 msgstr "🕜 It’s Bible time!"
